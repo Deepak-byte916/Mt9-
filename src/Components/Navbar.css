@@ -1,0 +1,184 @@
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 18px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #0b4f6c;
+  font-weight: bold;
+}
+
+.nav-logo span {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+
+.nav-logo small {
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #333333;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00a896;
+}
+
+/* CONTACT BUTTON */
+
+.nav-button {
+  background: #0b4f6c;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: #00a896;
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #0b4f6c;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* Hide mobile contact on desktop */
+
+.mobile-contact {
+  display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .nav-button {
+    padding: 10px 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .nav-container {
+    position: relative;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 15px);
+    left: -5.56%;
+    width: 111.12%;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 10px 5% 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 14px 0;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 15px;
+  }
+
+  .nav-links .mobile-contact {
+    display: block;
+    color: #0b4f6c;
+    font-weight: 600;
+    border-bottom: none;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .nav-logo span {
+    font-size: 24px;
+  }
+
+  .nav-logo small {
+    font-size: 7px;
+  }
+
+  .menu-toggle {
+    font-size: 25px;
+  }
+}

@@ -1,0 +1,183 @@
+
+/* MILESTONE SECTION */
+
+.milestone-section {
+  width: 100%;
+  padding: 90px 5%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.milestone-container {
+  max-width: 1100px;
+  min-height: 390px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+
+.milestone-content {
+  max-width: 420px;
+}
+
+.milestone-label {
+  display: inline-block;
+  padding: 7px 17px;
+  border: 1px solid #a9c9c9;
+  border-radius: 30px;
+  color: #0b4f6c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.milestone-content h2 {
+  color: #222222;
+  font-size: 42px;
+  margin: 25px 0 12px;
+}
+
+.milestone-content h2 span {
+  color: #0b4f6c;
+}
+
+.milestone-content p {
+  color: #718087;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* TIMELINE */
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 10px 0;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 17px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  border-left: 2px dashed #b7cecf;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 55px;
+}
+
+.timeline-year {
+  position: absolute;
+  left: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a4b1b4;
+  font-size: 12px;
+}
+
+.timeline-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  background: #ffffff;
+  border: 1px solid #e4efee;
+  border-radius: 13px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(11, 79, 108, 0.07);
+  transition: 0.3s;
+}
+
+.timeline-card:hover {
+  transform: translateX(5px);
+}
+
+.timeline-card h3 {
+  background: #e9f7f5;
+  color: #173f4c;
+  min-width: 65px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: 16px;
+}
+
+.timeline-card strong {
+  color: #173f4c;
+  font-size: 12px;
+}
+
+.timeline-card p {
+  color: #899497;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .milestone-section {
+    padding: 60px 6%;
+  }
+
+  .milestone-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .milestone-content {
+    max-width: 100%;
+    text-align: center;
+    margin: auto;
+  }
+
+  .milestone-content h2 {
+    font-size: 34px;
+  }
+
+  .timeline {
+    max-width: 500px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .timeline-item {
+    padding-left: 45px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .milestone-content h2 {
+    font-size: 30px;
+  }
+
+  .timeline-card {
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .timeline-card h3 {
+    min-width: 55px;
+    min-height: 55px;
+    font-size: 14px;
+  }
+
+  .timeline-card p {
+    font-size: 9px;
+  }
+
+}
